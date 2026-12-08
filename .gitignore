@@ -1,0 +1,8 @@
+.env
+.env.*
+lakers-db-config.php
+*.sql
+*.zip
+*.mp4
+*.mov
+*.mp3

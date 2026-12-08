@@ -1,0 +1,18 @@
+LAKESHOW — LIVE NBA SCORES (25-SECOND REFRESH)
+
+IMPORTANT: Back up these three files before copying:
+  nba-live.php
+  assets/js/lakers-nba-live.js
+  assets/css/lakers-nba-live.css
+
+1. Extract the ZIP.
+2. Copy nba-live.php and the assets folder into C:\xampp\htdocs\lakersstore\.
+3. Merge assets folders and replace these three named files only.
+4. Visit http://localhost/lakersstore/nba-live.php and press Ctrl+F5.
+5. For a current game day, the scoreboard fetches fresh ESPN data every 25 seconds while visible.
+6. An Auto-refresh checkbox lets the visitor pause updates; Refresh now works on any date.
+
+Existing schedules, conference standings, demo tickets, PHP authentication, and MySQL remain unchanged.
+Times are in Los Angeles. ESPN's undocumented feed is near-live, not a guaranteed real-time feed.
+During a feed error the last received scores remain visible with an error message.
+To force the updated JavaScript on the Tickets page preview too, change its lakers-nba-live.js?v=1 to ?v=3 (optional).
