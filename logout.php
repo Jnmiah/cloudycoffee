@@ -54,10 +54,10 @@ if ($_SERVER["REQUEST_METHOD"] !== "GET") {
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Log Out | Lakers Fan Store</title>
+    <title>Log Out | Cloudy Coffee Shop</title>
 
     <link rel="stylesheet"
-          href="assets/css/style.css?v=100">
+          href="assets/css/style.css?v=1">
 </head>
 
 <body class="login-page">
@@ -67,12 +67,12 @@ if ($_SERVER["REQUEST_METHOD"] !== "GET") {
     <section class="form-card">
 
         <img
-            class="auth-logo lakers-auth-logo"
-            src="assets/images/lakers-logo.png"
-            alt="Los Angeles Lakers"
+            class="auth-logo coffee-auth-logo"
+            src="assets/images/logo.svg"
+            alt="Cloudy Coffee Shop"
         >
 
-        <p class="eyebrow">LAKESHOW FOREVER</p>
+        <p class="eyebrow">SEE YOU SOON</p>
 
         <h1>Log out?</h1>
 

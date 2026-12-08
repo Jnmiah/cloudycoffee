@@ -153,10 +153,10 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Create Account | Lakers Fan Store</title>
+    <title>Create Account | Cloudy Coffee Shop</title>
 
     <link rel="stylesheet"
-          href="assets/css/style.css?v=100">
+          href="assets/css/style.css?v=1">
 
 </head>
 
@@ -169,12 +169,12 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     <section class="form-card">
 
         <img
-            class="auth-logo lakers-auth-logo"
-            src="assets/images/lakers-logo.png"
-            alt="Los Angeles Lakers"
+            class="auth-logo coffee-auth-logo"
+            src="assets/images/logo.svg"
+            alt="Cloudy Coffee Shop"
         >
 
-        <p class="eyebrow">JOIN LAKERS FAN STORE</p>
+        <p class="eyebrow">JOIN CLOUDY COFFEE SHOP</p>
 
         <h1>Create your account</h1>
 

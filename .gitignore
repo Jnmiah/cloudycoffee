@@ -1,8 +1,3 @@
-.env
-.env.*
-lakers-db-config.php
-*.sql
-*.zip
-*.mp4
-*.mov
-*.mp3
+*.local.php
+cloudycoffee-config.php
+*.part

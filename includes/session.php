@@ -18,5 +18,6 @@ if (session_status() !== PHP_SESSION_ACTIVE) {
         "samesite" => "Lax"
     ]);
 
+    session_name("cloudycoffee_session");
     session_start();
 }

@@ -2,13 +2,22 @@
 
 declare(strict_types=1);
 
-// Local XAMPP database configuration.
-// Replace with private hosting configuration on Namecheap.
-
-$databaseHost = "localhost";
-$databaseName = "lakers_store";
-$databaseUser = "root";
-$databasePassword = "";
+// Private config belongs outside the website document root.
+// For a website in public_html, this resolves to /home/CPANELUSER/cloudycoffee-config.php.
+$privatePath = getenv('COFFEE_CONFIG_PATH') ?: dirname(__DIR__, 2) . '/cloudycoffee-config.php';
+$config = [];
+if (is_file($privatePath)) {
+    $config = require $privatePath;
+    if (!is_array($config)) { http_response_code(500); exit('Invalid database configuration.'); }
+}
+function coffeeDbSetting(string $env, string $key, string $default, array $config): string {
+    $value = getenv($env);
+    return $value !== false ? $value : (string)($config[$key] ?? $default);
+}
+$databaseHost = coffeeDbSetting('COFFEE_DB_HOST', 'host', 'localhost', $config);
+$databaseName = coffeeDbSetting('COFFEE_DB_NAME', 'name', 'cloudy_coffee', $config);
+$databaseUser = coffeeDbSetting('COFFEE_DB_USER', 'user', 'root', $config);
+$databasePassword = coffeeDbSetting('COFFEE_DB_PASSWORD', 'password', '', $config);
 
 $dsn = "mysql:host={$databaseHost};dbname={$databaseName};charset=utf8mb4";
 
@@ -27,7 +36,7 @@ try {
         $options
     );
 } catch (PDOException $exception) {
-    error_log("Lakers Fan Store: Database connection failed.");
+    error_log("Cloudy Coffee Shop: Database connection failed.");
 
     http_response_code(500);
 

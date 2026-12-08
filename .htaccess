@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(README\.txt|\.gitignore|cloudycoffee-config\.php)$">
+    Require all denied
+</FilesMatch>

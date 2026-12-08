@@ -23,7 +23,7 @@ if (empty($_SESSION["login_csrf"])) {
 // concurrent requests from exceeding the limit for the same IP address.
 function reserveLoginAttempt(PDO $pdo, string $ip): bool
 {
-    $lockName = 'ls_login_' . substr(hash('sha256', $ip), 0, 48);
+    $lockName = 'cc_login_' . substr(hash('sha256', $ip), 0, 48);
     $lock = $pdo->prepare('SELECT GET_LOCK(:lock_name, 3)');
     $lock->execute(['lock_name' => $lockName]);
     if ((int) $lock->fetchColumn() !== 1) {
@@ -115,7 +115,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 }
             }
         } catch (PDOException | RuntimeException $exception) {
-            error_log("Lakers Fan Store: Login operation unavailable.");
+            error_log("Cloudy Coffee Shop: Login operation unavailable.");
             http_response_code(503);
             $error = "Login temporarily unavailable. Please try again later.";
         }
@@ -127,8 +127,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Log In | Lakers Fan Store</title>
-    <link rel="stylesheet" href="assets/css/style.css?v=100">
+    <title>Log In | Cloudy Coffee Shop</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=1">
 </head>
 <body class="login-page">
 
@@ -136,9 +136,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 <main class="form-page">
     <section class="form-card">
-        <img class="auth-logo lakers-auth-logo"
-             src="assets/images/lakers-logo.png"
-             alt="Los Angeles Lakers">
+        <img class="auth-logo coffee-auth-logo"
+             src="assets/images/logo.svg"
+             alt="Cloudy Coffee Shop">
         <p class="eyebrow">Welcome back</p>
         <h1>Log in</h1>
 
