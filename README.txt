@@ -1,5 +1,4 @@
-CLOUDY COFFEE SHOP — Step 9 (bundled local photos + shared hosting)
-
+CLOUDY COFFEE SHOP
 LOCAL XAMPP
 1. Back up the current cloudycoffee folder outside htdocs. Extract this ZIP into C:\xampp\htdocs.
 2. Photos are already included in assets/images as standard JPEG files. No download script or internet connection is required. Check reuse rights before public hosting.
@@ -17,4 +16,4 @@ Namecheap reference guides:
 https://www.namecheap.com/support/knowledgebase/article/9363/2180/how-to-create-and-maintain-databases-in-cpanel/
 https://www.namecheap.com/support/knowledgebase/article.aspx/9143/2180/how-to-import-and-export-a-database-via-phpmyadmin-access-denied-create-database-db_name-error/
 
-Photo sources: setup/PHOTO-SOURCES.txt and photo-credits.php. No external menu image requests. The original website and database are unchanged.
+
